@@ -1,6 +1,7 @@
 +++
 aliases = ["/projects/from-idea-to-market/", "/work/from-idea-to-market/"]
 weight = 4
+factsLayout = "context-first"
 cover = "images/sicultura-logo.png"
 coverFit = "contain"
 coverAlt = "Redesigned Sìcultura logo with a silhouette of Sicily and Ionic columns."

@@ -1,6 +1,7 @@
 +++
 aliases = ["/it/projects/from-idea-to-market/", "/it/work/from-idea-to-market/"]
 weight = 4
+factsLayout = "context-first"
 cover = "images/sicultura-logo.png"
 coverFit = "contain"
 coverAlt = "Logo rielaborato di Sìcultura con sagoma della Sicilia e colonne ioniche."

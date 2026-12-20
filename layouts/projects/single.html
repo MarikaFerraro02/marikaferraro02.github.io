@@ -14,7 +14,7 @@
     {{ $facts = where $facts "value" "!=" nil }}
     {{ with $facts }}
       <div>
-        <dl class="case-facts">
+        <dl class="case-facts{{ if eq $.Params.factsLayout "context-first" }} case-facts--context-first{{ end }}">
           {{ range . }}{{ if .value }}<div><dt class="eyebrow">{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}{{ end }}
         </dl>
         {{ $logos := "" }}

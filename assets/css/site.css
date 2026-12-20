@@ -182,17 +182,26 @@ ul { padding: 0; list-style: none; }
   overflow-wrap: break-word;
 }
 @media (min-width: 801px) {
-  .case-facts > div:nth-child(3n + 1):nth-last-child(2),
-  .case-facts > div:nth-child(3n + 2):last-child { grid-column: span 3; }
-  .case-facts > div:nth-child(3n + 1):last-child { grid-column: 1 / -1; }
+  .case-facts:not(.case-facts--context-first) > div:nth-child(3n + 1):nth-last-child(2),
+  .case-facts:not(.case-facts--context-first) > div:nth-child(3n + 2):last-child { grid-column: span 3; }
+  .case-facts:not(.case-facts--context-first) > div:nth-child(3n + 1):last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 800px) {
   .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-facts > div { grid-column: auto; }
-  .case-facts > div:nth-child(odd):last-child { grid-column: 1 / -1; }
+  .case-facts:not(.case-facts--context-first) > div:nth-child(odd):last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 480px) {
   .case-facts { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+}
+.case-facts--context-first {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
+}
+.case-facts--context-first > div { grid-column: auto; }
+.case-facts--context-first > div:first-child { grid-column: 1 / -1; }
+@media (max-width: 480px) {
+  .case-facts--context-first { grid-template-columns: minmax(0, 1fr); }
 }
 .case-facts dd { margin-top: 3px; font-size: .9rem; }
 .case-logos { display: flex; gap: 12px; margin-top: 12px; }
