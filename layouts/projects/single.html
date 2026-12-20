@@ -14,7 +14,7 @@
     {{ $facts = where $facts "value" "!=" nil }}
     {{ with $facts }}
       <div>
-        <dl class="case-facts{{ if eq (len .) 6 }} case-facts--six{{ end }}">
+        <dl class="case-facts">
           {{ range . }}{{ if .value }}<div><dt class="eyebrow">{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}{{ end }}
         </dl>
         {{ $logos := "" }}

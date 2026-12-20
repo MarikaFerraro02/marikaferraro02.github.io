@@ -14,7 +14,6 @@ team = "5 componenti"
 subtitle = "Ripensare la sicurezza abitativa"
 description = "Una proposta di marketing strategico per rendere la sicurezza abitativa più accessibile a chi vive in affitto. Terzo posto al CDVM Talent 2025."
 coverAlt = "Porta d’ingresso aperta su un ambiente domestico contemporaneo."
-coverCaption = "Immagine concettuale generata con IA. Non rappresenta un prodotto ufficiale Dierre."
 overviewTitle = "Il contesto e la sfida"
 
 [[sections]]

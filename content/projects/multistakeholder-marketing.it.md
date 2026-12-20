@@ -3,7 +3,6 @@ aliases = ["/it/work/multistakeholder-marketing/"]
 weight = 1
 cover = "images/marketing-multistakeholder.png"
 coverAlt = "Modello tridimensionale con elementi collegati a una sfera centrale, rappresentazione di una rete di stakeholder."
-coverCaption = "Immagine concettuale della relazione tra diversi stakeholder."
 title = "Marketing multistakeholder"
 category = "Marketing strategico / Ricerca accademica"
 context = "Tesi magistrale"

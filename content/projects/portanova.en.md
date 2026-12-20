@@ -14,7 +14,6 @@ team = "5 members"
 subtitle = "Rethinking home security"
 description = "A strategic marketing proposal to make home security more accessible to renters. Third place at CDVM Talent 2025."
 coverAlt = "An open entrance door leading into a contemporary home."
-coverCaption = "AI-generated conceptual image. It does not represent an official Dierre product."
 overviewTitle = "The context and challenge"
 
 [[sections]]

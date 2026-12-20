@@ -3,7 +3,6 @@ aliases = ["/it/work/ai-in-marketing/"]
 weight = 3
 cover = "images/intelligenza-artificiale-marketing.png"
 coverAlt = "Computer e tablet con immagini pubblicitarie di prodotti e grafici di marketing."
-coverCaption = "Immagine concettuale ispirata alle applicazioni dell’IA nella pubblicità."
 title = "L’impatto dell’IA sul marketing"
 category = "Intelligenza artificiale / Comunicazione aziendale"
 context = "Tesi triennale"
