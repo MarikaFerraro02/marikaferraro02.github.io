@@ -39,7 +39,7 @@ Open `http://localhost:8080/` to preview the production output. Python 3 is only
 | `layouts/` | Shared shell, homepage, case study and asset/link partials |
 | `assets/css/site.css`, `assets/js/site.js` | Design tokens, responsive styles and navigation behavior |
 | `static/images/`, `static/files/` | Illustrations and approved downloadable assets |
-| `.github/workflows/pages.yaml` | Manually dispatched GitHub Pages build and deployment |
+| `.github/workflows/pages.yaml` | GitHub Pages build and deployment on pushes to main or manual dispatch |
 
 ## Edit content and visuals
 
@@ -90,7 +90,7 @@ Publish only approved materials. Any file under `static/` can be directly retrie
 
 ## GitHub Pages
 
-After approval, use a separate GitHub repository and select **GitHub Actions** as the source in **Settings → Pages**. Push the source to its `main` branch, then manually run **Build and deploy portfolio** under **Actions**. The workflow retrieves the configured Pages URL and passes it to Hugo, including any repository subpath. Build output goes to `public/` and case study URLs lead to actual directories containing HTML files.
+After approval, use a separate GitHub repository and select **GitHub Actions** as the source in **Settings → Pages**. Push the source to its `main` branch to trigger **Build and deploy portfolio** under **Actions**. You can also run the workflow manually. The workflow retrieves the configured Pages URL and passes it to Hugo, including any repository subpath. Build output goes to `public/` and case study URLs lead to actual directories containing HTML files.
 
 No production domain is assumed. To build for a confirmed domain locally, set `baseURL` in `hugo.toml` or pass it at build time.
 
