@@ -72,7 +72,7 @@ ul { padding: 0; list-style: none; }
 .text-link { color: var(--burgundy); text-underline-offset: .31em; text-decoration-thickness: 1px; text-align: left; }
 .text-link:hover { text-decoration-thickness: 2px; }
 .location { display: flex; align-items: center; gap: 9px; margin-top: 27px; color: var(--muted); font-size: .82rem; }
-.location span { width: 8px; height: 8px; border: 1px solid var(--burgundy); border-radius: 50%; }
+.location span { width: 8px; height: 8px; background: var(--burgundy); border-radius: 50%; flex-shrink: 0; }
 .hero-visual {
   width: 100%;
   max-width: 420px;
