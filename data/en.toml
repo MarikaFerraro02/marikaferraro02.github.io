@@ -58,11 +58,12 @@ description = "I supported the HR team with CV screening and selection interview
 logo = "randstad"
 
 [[experience]]
-organization = "Junior Achievement Italia"
-role = "Marketing Director — JA Company Program"
-type = "Educational entrepreneurship · JA Company Program"
+organization = "Junior Achievement Italy"
+role = "Marketing Director — Sìcultura"
+type = "Student entrepreneurship · JA Company Program"
 period = "February–June 2019"
-description = "My team and I built and managed a student-run mini-enterprise, from idea to market launch. I was responsible for its marketing activities."
+description = "I led the marketing team of a student enterprise focused on digital innovation in tourism. I conducted market research and international customer segmentation and contributed to the value proposition of a multilingual QR code-based service. The project was presented at the regional competition in Catania."
+project = "/projects/sicultura"
 logo = "ja"
 
 [[interests]]

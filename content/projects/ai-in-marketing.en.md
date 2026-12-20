@@ -1,7 +1,9 @@
 +++
 aliases = ["/work/ai-in-marketing/"]
 weight = 3
-cover = "images/ai-in-marketing.svg"
+cover = "images/intelligenza-artificiale-marketing.png"
+coverAlt = "Laptop and tablet displaying product advertising concepts and marketing charts."
+coverCaption = "Conceptual image inspired by AI applications in advertising."
 title = "The Impact of AI on Marketing"
 category = "Artificial Intelligence / Corporate Communication"
 context = "Bachelor’s thesis"

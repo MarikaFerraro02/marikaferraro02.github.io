@@ -59,10 +59,11 @@ logo = "randstad"
 
 [[experience]]
 organization = "Junior Achievement Italia"
-role = "Responsabile Marketing — Impresa in Azione"
-type = "Imprenditorialità formativa · JA Company Program"
+role = "Responsabile Marketing — Sìcultura"
+type = "Imprenditorialità formativa · Impresa in Azione"
 period = "Febbraio–giugno 2019"
-description = "Con il mio team ho creato e gestito una mini-impresa studentesca, dall’idea al lancio sul mercato, curando le attività di marketing."
+description = "Ho coordinato il team marketing di una mini-impresa studentesca dedicata all’innovazione digitale nel turismo. Mi sono occupata dell’analisi di mercato, della segmentazione del pubblico internazionale e ho contribuito alla definizione della proposta di valore di un servizio multilingue basato su QR code. Il progetto è stato presentato alla competizione regionale di Catania."
+project = "/projects/sicultura"
 logo = "ja"
 
 [[interests]]

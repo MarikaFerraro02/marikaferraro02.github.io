@@ -10,7 +10,7 @@
   </header>
   {{ partial "project-image.html" (dict "page" . "lazy" false) }}
   <div class="case-layout">
-    {{ $facts := slice (dict "label" (T "context") "value" .Params.context) (dict "label" (T "organization") "value" .Params.organization) (dict "label" (T "projectYear") "value" .Params.year) (dict "label" (T "projectType" | default "Type") "value" .Params.projectType) (dict "label" (T "team" | default "Team") "value" .Params.team) (dict "label" (T "recognition") "value" .Params.recognition) }}
+    {{ $facts := slice (dict "label" (T "context") "value" .Params.context) (dict "label" (T "organization") "value" .Params.organization) (dict "label" (cond (isset .Params "period") (T "projectPeriod") (T "projectYear")) "value" (or .Params.period .Params.year)) (dict "label" (T "projectRole") "value" .Params.role) (dict "label" (T "industry") "value" .Params.industry) (dict "label" (T "projectType" | default "Type") "value" .Params.projectType) (dict "label" (T "team" | default "Team") "value" .Params.team) (dict "label" (T "recognition") "value" .Params.recognition) }}
     {{ $facts = where $facts "value" "!=" nil }}
     {{ with $facts }}
       <div>

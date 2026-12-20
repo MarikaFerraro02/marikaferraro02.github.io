@@ -115,7 +115,7 @@ Use a trailing slash. The workflow uses the URL returned by Pages, so change the
 
 - Exact master’s graduation date, the official bachelor’s thesis title, abstracts, findings, and permitted supporting or downloadable documents.
 - Original PortaNova presentation, additional business model details and individual team contributions. The portfolio brief confirms the name PortaNova, rental-market focus, five-person team and third place on November 26, 2025. Verify permission before publishing additional challenge materials.
-- Any additional verified Randstad outcomes, and the original JA Company Program project details.
+- Any additional verified Randstad outcomes and optional authentic Sìcultura materials from 2019. The Sìcultura concept, marketing role and Catania competition presentation are documented in the portfolio brief.
 - Professional portrait, both CVs, approved email, current career objectives, and approval of the bilingual positioning and biography.
 - Any subsequent changes to tools or language proficiency. The current CV lists native Italian and B1 English and French.
 - Licensed institutional logos, approved authentic project photographs and the final GitHub Pages repository and domain.

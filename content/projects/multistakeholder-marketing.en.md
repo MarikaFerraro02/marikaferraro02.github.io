@@ -1,7 +1,9 @@
 +++
 aliases = ["/work/multistakeholder-marketing/"]
 weight = 1
-cover = "images/stakeholders.svg"
+cover = "images/marketing-multistakeholder.png"
+coverAlt = "Three-dimensional model of connected elements around a central sphere, representing a stakeholder network."
+coverCaption = "Conceptual image of relationships among stakeholders."
 title = "Multistakeholder Marketing"
 category = "Strategic Marketing / Academic Research"
 context = "Master’s thesis"
