@@ -287,5 +287,4 @@ ul { padding: 0; list-style: none; }
 .research-insights { display: grid; gap: 22px; }
 .research-insights dl { display: grid; gap: 10px 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 
-.project-cover figcaption { margin-top: 6px; color: var(--muted); font-size: .78rem; }
 .case-study > .project-cover .project-image img { aspect-ratio: auto; }

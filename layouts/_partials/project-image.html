@@ -19,6 +19,5 @@
     <div class="project-image{{ if eq .page.Params.coverFit "contain" }} project-image--contain{{ end }}">
       <img src="{{ $url }}" width="{{ $width }}" height="{{ $height }}" alt="{{ .page.Params.coverAlt }}"{{ if .lazy }} loading="lazy" decoding="async"{{ end }}>
     </div>
-    {{ with .page.Params.coverCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
   </figure>
 {{ end }}
