@@ -1,0 +1,134 @@
+role = "Neolaureata magistrale in Direzione d’Impresa, Marketing e Strategia"
+heroLabel = "Marketing · Brand · Comunicazione"
+location = "A Torino, Italia"
+portraitAlt = "Ritratto di Marika Ferraro"
+heroLine = "Capire le persone, dare forma alle idee."
+heroIntro = "Cerco la mia prima opportunità nel marketing, con un interesse particolare per il brand management, la pubblicità, la comunicazione e la strategia."
+bio = [
+  "Ho iniziato il mio percorso nella comunicazione d’impresa, studiando come l’intelligenza artificiale può aiutare a personalizzare l’esperienza cliente e a ottimizzare le campagne, tenendo conto di privacy ed etica.",
+  "Durante il tirocinio di ricerca all’Università di Torino ho confrontato il modo in cui sette imprese, tre delle quali del largo consumo, usano l’IA e altre tecnologie emergenti nel marketing. Progettare le interviste e analizzare le risposte mi ha insegnato a partire da domande concrete e a mettere a confronto punti di vista diversi.",
+  "Ora vorrei portare questo metodo nel lavoro sui brand e sulle campagne, unendo la comprensione dei consumatori allo sviluppo di idee creative.",
+]
+
+[honors]
+grade = "110/110 e lode con menzione accademica"
+
+[[education]]
+institution = "Università degli Studi di Torino"
+program = "Direzione d’Impresa, Marketing e Strategia"
+credential = "Laurea magistrale"
+period = "2024–novembre 2026"
+description = "Tesi su come le imprese integrano le tecnologie emergenti nelle decisioni di marketing."
+honors = true
+logo = "unito"
+
+[[education]]
+institution = "SAA – School of Management, Università degli Studi di Torino"
+program = "Management dell’informazione e comunicazione aziendale"
+credential = "Laurea triennale"
+period = "2021–2024"
+grade = "100/110"
+description = "Tesi sull’IA nella personalizzazione dell’esperienza cliente e nell’ottimizzazione delle campagne, con attenzione a privacy, GDPR, diritto d’autore ed etica."
+logo = "saa"
+
+[[education]]
+institution = "ISS Tecnico e Professionale G.B. Ferrigno"
+period = "2016–2021"
+homepage = false
+credential = "Diploma in Amministrazione, Finanza e Marketing"
+grade = "100/100"
+
+[[experience]]
+organization = "Università di Torino"
+role = "Tirocinio di ricerca in Marketing Strategico"
+period = "Febbraio–novembre 2026"
+location = "Torino, Italia"
+description = "Ho confrontato sette imprese di settori diversi, tre del largo consumo (FMCG), per capire come applicano l’IA e altre tecnologie emergenti al marketing. Ho progettato una guida per interviste semistrutturate, condotto sei interviste e raccolto risposte scritte dalla settima impresa. Ho poi organizzato le risposte per temi e confrontato i casi."
+project = "/projects/multistakeholder-marketing"
+logo = "unito"
+
+[[experience]]
+organization = "Randstad Italia"
+role = "Risorse umane — Stage"
+type = "Tirocinio professionale"
+period = "Febbraio–maggio 2024"
+duration = "4 mesi"
+location = "Chieri, Italia"
+description = "Ho supportato il team HR nello screening dei CV e nei colloqui di selezione, oltre ad aggiornare i dati nel gestionale interno."
+logo = "randstad"
+
+[[experience]]
+organization = "Junior Achievement Italia"
+role = "Responsabile Marketing — Impresa in Azione"
+type = "Imprenditorialità formativa · JA Company Program"
+period = "Febbraio–giugno 2019"
+description = "Con il mio team ho creato e gestito una mini-impresa studentesca, dall’idea al lancio sul mercato, curando le attività di marketing."
+logo = "ja"
+
+[[interests]]
+title = "Marketing e brand"
+label = "Aree di interesse e competenze"
+items = ["Brand management, pubblicità e comunicazione", "Marketing strategico e marketing mix (4P)", "Applicazioni dell’IA e dei dati dei consumatori nel marketing"]
+
+[[interests]]
+title = "Ricerca e analisi"
+label = "Metodi applicati"
+items = ["Ricerca qualitativa e progettazione di interviste", "Codifica tematica e confronto tra casi", "Scopus, Web of Science e Google Scholar"]
+
+[[interests]]
+title = "Strumenti e collaborazione"
+label = "Competenze trasversali"
+items = ["Microsoft Office, Excel per l’analisi dei dati e Canva", "IA generativa: ChatGPT e Claude", "Lavoro di squadra e comunicazione", "Pensiero critico, soluzione creativa dei problemi e gestione del tempo"]
+
+[[certifications]]
+title = "Fondamenti di Analisi dei Dati con Excel"
+issuer = "ProfessionAI"
+date = "Agosto 2025"
+logo = "professionai"
+
+[[certifications]]
+title = "Diplôme de français professionnel (DFP) – B1"
+lang = "fr"
+issuer = "Chambre de commerce et d’industrie de région Paris Île-de-France"
+date = "Dicembre 2023"
+language = "Francese"
+level = "B1 certificato"
+logo = "cci"
+
+[[certifications]]
+title = "BEC – B1"
+detail = "Business English Certificate"
+issuer = "University of Cambridge"
+date = "Maggio 2023"
+language = "Inglese"
+level = "B1 certificato"
+logo = "cambridge"
+
+[[certifications]]
+title = "Coaching Lab"
+date = "2023"
+detail = "Programma di sviluppo delle competenze trasversali: lavoro di squadra, comunicazione e gestione dello stress."
+
+[[languages]]
+language = "Italiano"
+level = "Madrelingua"
+
+[projectsCta]
+title = "Esplora i miei progetti."
+intro = "Scopri le mie ricerche, i progetti di marketing e il mio approccio alla strategia."
+[about]
+label = "Chi sono"
+title = "Curiosità. Strategia. Prospettiva."
+[journey]
+label = "Il mio percorso"
+title = "Formazione ed esperienze"
+[expertise]
+label = "Competenze e interessi"
+title = "Uno sguardo strategico."
+[credentials]
+label = "Certificazioni"
+title = "Certificazioni e lingue."
+[contact]
+label = "Contatti"
+title = "Entriamo in contatto."
+intro = "Cerco la mia prima opportunità nel marketing. Mi interessa confrontarmi con team aziendali e agenzie che lavorano su brand, campagne e strategia."

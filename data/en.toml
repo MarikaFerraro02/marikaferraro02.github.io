@@ -1,0 +1,134 @@
+role = "Recent Master’s Graduate in Business Management, Marketing and Strategy"
+heroLabel = "Marketing · Brand · Communications"
+location = "Based in Turin, Italy"
+portraitAlt = "Portrait of Marika Ferraro"
+heroLine = "Understanding people, shaping ideas."
+heroIntro = "I’m looking for my first role in marketing, with a particular interest in brand management, advertising, communications and strategy."
+bio = [
+  "I started in corporate communications, studying how AI can help personalize customer experiences and optimize campaigns while accounting for privacy and ethics.",
+  "During my research internship at the University of Turin, I compared how seven firms, including three in fast-moving consumer goods, use AI and other emerging technologies in marketing. Designing the interviews and analyzing the responses taught me to start with practical questions and compare different perspectives.",
+  "I’d like to bring that approach to brand and campaign work, using what I learn about consumers to develop creative ideas.",
+]
+
+[honors]
+grade = "110/110 cum laude with academic commendation"
+
+[[education]]
+institution = "University of Turin"
+program = "Business Management, Marketing and Strategy"
+credential = "Master’s degree"
+period = "2024–November 2026"
+description = "Thesis on how companies integrate emerging technologies into marketing decisions."
+honors = true
+logo = "unito"
+
+[[education]]
+institution = "SAA – School of Management, University of Turin"
+program = "Information Management and Corporate Communication"
+credential = "Bachelor’s degree"
+period = "2021–2024"
+grade = "100/110"
+description = "Thesis on AI in customer experience personalization and campaign optimization, with attention to privacy, GDPR, copyright and ethics."
+logo = "saa"
+
+[[education]]
+institution = "ISS Tecnico e Professionale G.B. Ferrigno"
+period = "2016–2021"
+homepage = false
+credential = "High School Diploma in Administration, Finance and Marketing"
+grade = "100/100"
+
+[[experience]]
+organization = "University of Turin"
+role = "Strategic Marketing Research Intern"
+period = "February–November 2026"
+location = "Turin, Italy"
+description = "I compared seven firms across industries, including three fast-moving consumer goods (FMCG) companies, to understand how they apply AI and other emerging technologies to marketing. I designed a semi-structured interview guide, conducted six interviews and collected a written response from the seventh firm. I then coded the responses by theme and compared the cases."
+project = "/projects/multistakeholder-marketing"
+logo = "unito"
+
+[[experience]]
+organization = "Randstad Italia"
+role = "Human Resources Intern"
+type = "Professional internship"
+period = "February–May 2024"
+duration = "4 months"
+location = "Chieri, Italy"
+description = "I supported the HR team with CV screening and selection interviews and updated records in the internal management system."
+logo = "randstad"
+
+[[experience]]
+organization = "Junior Achievement Italia"
+role = "Marketing Director — JA Company Program"
+type = "Educational entrepreneurship · JA Company Program"
+period = "February–June 2019"
+description = "My team and I built and managed a student-run mini-enterprise, from idea to market launch. I was responsible for its marketing activities."
+logo = "ja"
+
+[[interests]]
+title = "Marketing & brand"
+label = "Interests and skills"
+items = ["Brand management, advertising and communications", "Strategic marketing and the marketing mix (4Ps)", "Applications of AI and consumer data in marketing"]
+
+[[interests]]
+title = "Research & analysis"
+label = "Applied methods"
+items = ["Qualitative research and interview design", "Thematic coding and cross-case analysis", "Scopus, Web of Science and Google Scholar"]
+
+[[interests]]
+title = "Tools & collaboration"
+label = "Practical skills"
+items = ["Microsoft Office, Excel for data analysis and Canva", "Generative AI: ChatGPT and Claude", "Teamwork and communication", "Critical thinking, creative problem-solving and time management"]
+
+[[certifications]]
+title = "Fundamentals of Data Analysis with Excel"
+issuer = "ProfessionAI"
+date = "August 2025"
+logo = "professionai"
+
+[[certifications]]
+title = "Diplôme de français professionnel (DFP) – B1"
+lang = "fr"
+issuer = "Chambre de commerce et d’industrie de région Paris Île-de-France"
+date = "December 2023"
+language = "French"
+level = "Certified B1"
+logo = "cci"
+
+[[certifications]]
+title = "BEC – B1"
+detail = "Business English Certificate"
+issuer = "University of Cambridge"
+date = "May 2023"
+language = "English"
+level = "Certified B1"
+logo = "cambridge"
+
+[[certifications]]
+title = "Coaching Lab"
+date = "2023"
+detail = "Soft skills development programme covering teamwork, communication and stress management."
+
+[[languages]]
+language = "Italian"
+level = "Native"
+
+[projectsCta]
+title = "Explore my work."
+intro = "Discover my academic research, marketing projects and approach to strategy."
+[about]
+label = "About me"
+title = "Curiosity. Strategy. Perspective."
+[journey]
+label = "My journey"
+title = "Education and experience"
+[expertise]
+label = "Skills & interests"
+title = "A strategic mindset."
+[credentials]
+label = "Credentials"
+title = "Certifications & languages."
+[contact]
+label = "Get in touch"
+title = "Let’s connect."
+intro = "I’m looking for my first role in marketing and would like to hear from in-house teams and agencies working on brands, campaigns and strategy."

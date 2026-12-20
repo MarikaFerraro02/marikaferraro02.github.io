@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#f8f5ef" stroke-opacity=".14"/></pattern>
+    <pattern id="points" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2" fill="#ead9c7"/></pattern>
+    <clipPath id="window"><path d="M281 450V274a199 199 0 0 1 398 0v176z"/></clipPath>
+  </defs>
+  <path fill="#482b32" d="M0 0h960v600H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v600H0z"/>
+  <path fill="none" stroke="#e8ded2" stroke-opacity=".56" d="M55 63h850v474H55z"/>
+  <g clip-path="url(#window)">
+    <path fill="#722f40" d="M281 74h398v377H281z"/>
+    <path fill="url(#points)" opacity=".55" d="M281 74h398v377H281z"/>
+    <g fill="none" stroke="#efdcc8" stroke-width="2">
+      <path d="m239 385 131-52 95 59 82-120 58 22 100-137"/>
+      <path d="m239 408 131-53 95 60 82-121 58 22 100-137" opacity=".55"/>
+      <path d="m239 430 131-53 95 60 82-121 58 22 100-137" opacity=".33"/>
+    </g>
+    <g fill="#f3e6d8"><circle cx="370" cy="333" r="8"/><circle cx="465" cy="392" r="8"/><circle cx="547" cy="272" r="8"/><circle cx="605" cy="294" r="8"/></g>
+  </g>
+  <path fill="none" stroke="#cfac91" d="M281 450V274a199 199 0 0 1 398 0v176zM247 472h466"/>
+  <path fill="none" stroke="#efdcc8" stroke-opacity=".55" stroke-dasharray="4 7" d="M55 300h850M480 63v474"/>
+</svg>

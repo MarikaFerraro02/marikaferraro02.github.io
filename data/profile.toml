@@ -1,0 +1,19 @@
+name = "Marika Ferraro"
+linkedin = "https://www.linkedin.com/in/marika-ferraro-330617277/"
+portrait = "images/marika-ferraro.jpeg"
+email = ""
+
+[cv]
+en = "files/marika-ferraro-cv-en.pdf"
+it = "files/marika-ferraro-cv-it.pdf"
+
+[logos]
+unito = ""
+saa = ""
+randstad = ""
+ja = ""
+professionai = ""
+cambridge = ""
+cci = ""
+cdvm = ""
+dierre = ""

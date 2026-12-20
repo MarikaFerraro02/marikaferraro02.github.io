@@ -1,0 +1,6 @@
+{{- $cv := "" -}}
+{{- $path := index site.Data.profile.cv .Language.Lang -}}
+{{- if and $path (fileExists (printf "static/%s" $path)) -}}
+  {{- $cv = $path -}}
+{{- end -}}
+{{- return $cv -}}

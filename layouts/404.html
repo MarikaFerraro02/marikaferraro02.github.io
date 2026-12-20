@@ -1,0 +1,9 @@
+{{ define "main" }}
+<section class="wrap section" aria-labelledby="error-title">
+  <h1 id="error-title">{{ T "missingPage" }}</h1>
+  <a class="text-link" href="{{ .Site.Home.RelPermalink }}">{{ T "home" }}{{ partial "arrow.html" "horizontal" }}</a>
+  {{ range .Site.Home.Translations }}
+    <a class="text-link" lang="{{ .Language.LanguageCode }}" hreflang="{{ .Language.LanguageCode }}" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
+  {{ end }}
+</section>
+{{ end }}

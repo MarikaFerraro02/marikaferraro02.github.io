@@ -1,0 +1,24 @@
+{{- $src := .page.Params.cover -}}
+{{- $width := 960 -}}
+{{- $height := 600 -}}
+{{- $url := "" -}}
+{{- with $src -}}
+  {{- with resources.Get . -}}
+    {{- $cover := .Resize "1440x webp q85" -}}
+    {{- $url = $cover.RelPermalink -}}
+    {{- $width = $cover.Width -}}
+    {{- $height = $cover.Height -}}
+  {{- else -}}
+    {{- if fileExists (printf "static/%s" $src) -}}
+      {{- $url = $src | relURL -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{ if $url }}
+  <figure class="project-cover">
+    <div class="project-image">
+      <img src="{{ $url }}" width="{{ $width }}" height="{{ $height }}" alt="{{ .page.Params.coverAlt }}"{{ if .lazy }} loading="lazy" decoding="async"{{ end }}>
+    </div>
+    {{ with .page.Params.coverCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+{{ end }}

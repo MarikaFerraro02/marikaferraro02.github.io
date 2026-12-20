@@ -1,0 +1,43 @@
+<section class="wrap section" id="journey" aria-labelledby="journey-title">
+  <div class="section-heading">{{ partial "heading.html" (dict "number" "02" "id" "journey" "section" .copy.journey) }}</div>
+  <div class="journey-grid">
+    <div>
+      <h3 class="column-title">{{ T "education" }}</h3>
+      {{ range where .copy.education "homepage" "ne" false }}
+        <article class="journey-entry">
+          {{ with .period }}<p class="eyebrow">{{ . }}</p>{{ end }}
+          {{ partial "institution-logo.html" .logo }}
+          <h4>{{ .institution }}</h4>
+          {{ with .program }}<p>{{ . }}</p>{{ end }}
+          {{ with .credential }}<p class="entry-detail">{{ . }}</p>{{ end }}
+          {{ if .honors }}{{ with $.copy.honors.grade }}<p class="entry-grade">{{ . }}</p>{{ end }}{{ end }}
+          {{ with .description }}<p class="entry-description">{{ . }}</p>{{ end }}
+          {{ with .thesis }}<p class="entry-description">{{ . }}</p>{{ end }}
+        </article>
+      {{ end }}
+    </div>
+    <div>
+      <h3 class="column-title">{{ T "experience" }}</h3>
+      {{ range .copy.experience }}
+        <article class="journey-entry">
+          {{ with .period }}<p class="eyebrow">{{ . }}</p>{{ end }}
+          {{ partial "institution-logo.html" .logo }}
+          <h4>{{ .organization }}</h4>
+          <p>{{ .role }}</p>
+          {{ with .type }}<p class="entry-detail">{{ . }}</p>{{ end }}
+          {{ $meta := slice }}
+          {{ with .duration }}{{ $meta = $meta | append . }}{{ end }}
+          {{ with .location }}{{ $meta = $meta | append . }}{{ end }}
+          {{ with .arrangement }}{{ $meta = $meta | append . }}{{ end }}
+          {{ with $meta }}<p class="entry-detail">{{ delimit . " · " }}</p>{{ end }}
+          {{ with .description }}<p class="entry-description">{{ . }}</p>{{ end }}
+          {{ with .responsibilities }}<h5>{{ T "responsibilities" }}</h5><ul class="entry-list">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+          {{ with .achievements }}<h5>{{ T "achievements" }}</h5><ul class="entry-list">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+          {{ with .project }}{{ with $.page.Site.GetPage . }}
+            <a class="text-link" href="{{ .RelPermalink }}">{{ .Title }}{{ partial "arrow.html" "diagonal" }}</a>
+          {{ end }}{{ end }}
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>

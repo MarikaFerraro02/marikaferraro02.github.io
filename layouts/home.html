@@ -1,0 +1,69 @@
+{{ define "main" }}
+{{ $profile := site.Data.profile }}
+{{ $copy := index site.Data .Language.Lang }}
+{{ $cv := partial "cv.html" . }}
+{{ $projects := .Site.GetPage "/projects" }}
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow hero-label"><span class="accent-rule" aria-hidden="true"></span>{{ $copy.heroLabel }}</p>
+    <h1 id="hero-title">{{ $profile.name }}<span>.</span></h1>
+    <p class="hero-line">{{ $copy.heroLine }}</p>
+    <p class="hero-role">{{ $copy.role }}</p>
+    <p class="hero-intro">{{ $copy.heroIntro }}</p>
+    <div class="actions">
+      <a class="button button-primary" href="{{ $projects.RelPermalink }}">{{ T "explore" }}{{ partial "arrow.html" "horizontal" }}</a>
+      {{ if $cv }}<a class="button button-outline" href="{{ $cv | relURL }}" download>{{ T "download" }}{{ partial "arrow.html" "diagonal" }}</a>
+      {{ else }}<a class="text-link" href="{{ $profile.linkedin }}" rel="me">{{ T "linkedin" }}{{ partial "arrow.html" "diagonal" }}</a>{{ end }}
+    </div>
+    <p class="location"><span aria-hidden="true"></span>{{ $copy.location }}</p>
+  </div>
+  <div class="hero-visual">
+    {{ if and $profile.portrait (fileExists (printf "static/%s" $profile.portrait)) }}
+      <img class="portrait" src="{{ $profile.portrait | relURL }}" width="1086" height="1448" alt="{{ $copy.portraitAlt }}" fetchpriority="high">
+    {{ else }}
+      <img class="portrait portrait-placeholder" src="{{ "images/portrait-placeholder.svg" | relURL }}" width="600" height="760" alt="">
+    {{ end }}
+  </div>
+</section>
+<section class="about-band" id="about" aria-labelledby="about-title">
+  <div class="wrap section split">
+    <div class="section-heading">{{ partial "heading.html" (dict "number" "01" "id" "about" "section" $copy.about) }}</div>
+    <div class="body-copy">{{ range $copy.bio }}<p>{{ . }}</p>{{ end }}</div>
+  </div>
+</section>
+
+{{ partial "journey.html" (dict "copy" $copy "page" .) }}
+
+<section class="expertise-band" id="expertise" aria-labelledby="expertise-title">
+  <div class="wrap section">
+    <div class="section-heading">{{ partial "heading.html" (dict "number" "03" "id" "expertise" "section" $copy.expertise) }}</div>
+    <div class="interest-grid">
+      {{ range $copy.interests }}
+        <div><p class="eyebrow">{{ .label }}</p><h3>{{ .title }}</h3><ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ partial "credentials.html" $copy }}
+
+<section class="wrap projects-cta" id="work" aria-labelledby="projects-cta-title">
+  <div>
+    <h2 id="projects-cta-title">{{ $copy.projectsCta.title }}</h2>
+    <p>{{ $copy.projectsCta.intro }}</p>
+  </div>
+  <a class="button button-primary" href="{{ $projects.RelPermalink }}">{{ T "allProjects" }}{{ partial "arrow.html" "horizontal" }}</a>
+</section>
+
+<section class="contact-band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap section">
+    <div class="section-heading">{{ partial "heading.html" (dict "number" "05" "id" "contact" "section" $copy.contact) }}</div>
+    <div class="actions" id="resume">
+      <a class="button button-light" rel="me" href="{{ $profile.linkedin }}">LinkedIn{{ partial "arrow.html" "diagonal" }}</a>
+      {{ with $profile.email }}<a class="text-link" href="mailto:{{ . }}">{{ T "email" }}{{ partial "arrow.html" "diagonal" }}</a>{{ end }}
+      {{ range $profile.socials }}{{ if and .url .label }}<a class="text-link" href="{{ .url }}" rel="me">{{ .label }}{{ partial "arrow.html" "diagonal" }}</a>{{ end }}{{ end }}
+      {{ if $cv }}<a class="button button-outline" href="{{ $cv | relURL }}" download>{{ T "download" }}{{ partial "arrow.html" "horizontal" }}</a>{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

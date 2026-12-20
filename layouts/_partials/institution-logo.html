@@ -1,0 +1,6 @@
+{{- with . -}}
+  {{- $path := index (site.Data.profile.logos | default dict) . -}}
+  {{- if and $path (fileExists (printf "static/%s" $path)) -}}
+    <img class="institution-logo" src="{{ $path | relURL }}" width="88" height="48" alt="" loading="lazy" decoding="async">
+  {{- end -}}
+{{- end -}}

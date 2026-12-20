@@ -1,0 +1,60 @@
+{{ if .sampleTitle }}
+<section aria-labelledby="sample-title">
+  <h2 id="sample-title">{{ .sampleTitle }}</h2>
+  <dl class="research-metrics">
+    {{ range .metrics }}
+      <div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+    {{ end }}
+  </dl>
+  <figure class="research-sample">
+    <div class="research-mosaic" aria-hidden="true">
+      {{ range .sampleGroups }}
+        {{ $highlight := .highlight }}
+        {{ range seq .count }}<span{{ if $highlight }} class="research-fmcg"{{ end }}></span>{{ end }}
+      {{ end }}
+    </div>
+    <figcaption class="research-legend">
+      {{ range .sampleGroups }}
+        <span><i{{ if .highlight }} class="research-fmcg"{{ end }} aria-hidden="true"></i>{{ .count }} {{ .label }}</span>
+      {{ end }}
+    </figcaption>
+  </figure>
+  <p>{{ .sampleNote }}</p>
+</section>
+{{ end }}
+<section aria-labelledby="areas-title">
+  <h2 id="areas-title">{{ .areasTitle }}</h2>
+  <ul class="research-areas">
+    {{ range .areas }}<li><h3>{{ .title }}</h3><p>{{ .body }}</p></li>{{ end }}
+  </ul>
+</section>
+<section aria-labelledby="method-title">
+  <h2 id="method-title">{{ .methodTitle }}</h2>
+  <ol class="research-process">
+    {{ range $index, $step := .steps }}
+      <li><span class="research-step" aria-hidden="true">{{ printf "%02d" (add $index 1) }}</span><div><h3>{{ $step.title }}</h3><p>{{ $step.body }}</p></div></li>
+    {{ end }}
+  </ol>
+</section>
+<section aria-labelledby="insights-title">
+  <h2 id="insights-title">{{ .insightsTitle }}</h2>
+  {{ if .dimensions }}
+  <figure class="research-diagram">
+    <figcaption>{{ .diagramCaption }}</figcaption>
+    <dl>
+      {{ range .dimensions }}<div><dt>{{ .title }}</dt><dd>{{ .body }}</dd></div>{{ end }}
+    </dl>
+  </figure>
+  {{ end }}
+  <div class="research-insights">
+    {{ range .insights }}
+      <section>
+        <h3>{{ .title }}</h3>
+        <dl>
+          <div><dt>{{ $.evidenceLabel }}</dt><dd>{{ .evidence }}</dd></div>
+          <div><dt>{{ $.interpretationLabel }}</dt><dd>{{ .interpretation }}</dd></div>
+        </dl>
+      </section>
+    {{ end }}
+  </div>
+</section>

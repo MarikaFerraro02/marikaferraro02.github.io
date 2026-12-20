@@ -1,0 +1,41 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := .Title }}
+{{ $description := .Description }}
+{{ if and .IsHome (strings.Contains $description "%s") }}
+  {{ $description = printf $description (index site.Data .Language.Lang).honors.grade }}
+{{ end }}
+{{ if eq .Kind "404" }}
+  {{ $title = T "missingPage" }}
+  {{ $description = $title }}
+  <meta name="robots" content="noindex">
+{{ end }}
+{{ if not .IsHome }}{{ $title = printf "%s | %s" $title .Site.Title }}{{ end }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:locale" content="{{ cond (eq .Language.Lang "it") "it_IT" "en_US" }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+{{ if and hugo.IsProduction (ne .Kind "404") (hasPrefix .Site.BaseURL "https://") }}
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{ range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+    {{ if eq .Language.Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}
+  {{ end }}
+{{ end }}
+{{ if .IsHome }}
+  {{ $profile := site.Data.profile }}
+  {{ $person := dict "@context" "https://schema.org" "@type" "Person" "name" $profile.name "sameAs" (slice $profile.linkedin) }}
+  <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{ end }}
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+{{ $css := resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

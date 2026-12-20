@@ -1,0 +1,82 @@
+{{ define "main" }}
+<article class="wrap case-study">
+  <header class="case-header">
+    <a class="text-link case-back" href="{{ .CurrentSection.RelPermalink }}"><span aria-hidden="true">←</span> {{ T "back" }}</a>
+    <p class="eyebrow">{{ printf "%02d" .Weight }} / {{ .Params.category }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.titleNote }}<p class="case-note">{{ . }}</p>{{ end }}
+    {{ with .Params.subtitle }}<p class="case-subtitle">{{ . }}</p>{{ end }}
+    <p class="case-intro">{{ .Description }}</p>
+  </header>
+  {{ partial "project-image.html" (dict "page" . "lazy" false) }}
+  <div class="case-layout">
+    {{ $facts := slice (dict "label" (T "context") "value" .Params.context) (dict "label" (T "organization") "value" .Params.organization) (dict "label" (T "projectYear") "value" .Params.year) (dict "label" (T "projectType" | default "Type") "value" .Params.projectType) (dict "label" (T "team" | default "Team") "value" .Params.team) (dict "label" (T "recognition") "value" .Params.recognition) }}
+    {{ $facts = where $facts "value" "!=" nil }}
+    {{ with $facts }}
+      <div>
+        <dl class="case-facts{{ if eq (len .) 6 }} case-facts--six{{ end }}">
+          {{ range . }}{{ if .value }}<div><dt class="eyebrow">{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}{{ end }}
+        </dl>
+        {{ $logos := "" }}
+        {{ range $.Params.logo }}{{ $logos = print $logos (partial "institution-logo.html" .) }}{{ end }}
+        {{ with $logos }}<div class="case-logos">{{ . | safeHTML }}</div>{{ end }}
+      </div>
+    {{ end }}
+    <div class="case-body">
+      {{ with .Content }}
+        <section><h2>{{ $.Params.overviewTitle | default (T "overview") }}</h2>{{ . }}</section>
+      {{ end }}
+      {{ with .Params.research }}{{ partial "research-case.html" . }}{{ end }}
+      {{ range .Params.sections }}
+        {{ if and .title .body }}<section><h2>{{ .title }}</h2>{{ $.RenderString (dict "display" "block") .body }}</section>{{ end }}
+      {{ end }}
+      {{ with .Params.officialTitle }}
+        <section><h2>{{ T "officialTitle" }}</h2><p>{{ . }}</p></section>
+      {{ end }}
+      {{ range .Params.images }}
+        {{ if and .src .width .height (fileExists (printf "static/%s" .src)) }}
+          <figure>
+            <img src="{{ .src | relURL }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+            {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+          </figure>
+        {{ end }}
+      {{ end }}
+      {{ with .Params.download }}
+        {{ if and .path .label (fileExists (printf "static/%s" .path)) }}
+          <a class="button button-primary" href="{{ .path | relURL }}" download>{{ .label }}{{ partial "arrow.html" "horizontal" }}</a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+  {{ $other := .CurrentSection.RegularPages.ByWeight }}
+  {{ $index := 0 }}
+  {{ range $i, $project := $other }}{{ if eq $project.RelPermalink $.RelPermalink }}{{ $index = $i }}{{ end }}{{ end }}
+  {{ $adjacent := slice }}
+  {{ if gt $index 0 }}{{ $adjacent = $adjacent | append (index $other (sub $index 1)).RelPermalink }}{{ end }}
+  {{ if lt (add $index 1) (len $other) }}{{ $adjacent = $adjacent | append (index $other (add $index 1)).RelPermalink }}{{ end }}
+  {{ $related := slice }}
+  {{ range .Params.related }}
+    {{ with $.Site.GetPage . }}
+      {{ if and (ne .RelPermalink $.RelPermalink) (not (in $adjacent .RelPermalink)) }}
+        {{ $related = $related | append . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ with $related }}
+    <nav class="case-related" aria-label="{{ T "related" }}">
+      <p class="eyebrow">{{ T "related" }}</p>
+      {{ range . }}<a class="text-link" href="{{ .RelPermalink }}">{{ .Title }}{{ partial "arrow.html" "diagonal" }}</a>{{ end }}
+    </nav>
+  {{ end }}
+  {{ if gt (len $other) 1 }}
+    <nav class="case-nav" aria-label="{{ T "projectsNav" }}">
+      {{ if gt $index 0 }}{{ with index $other (sub $index 1) }}
+        <a href="{{ .RelPermalink }}"><span class="eyebrow">← {{ T "previous" }}</span><span>{{ .Title }}</span></a>
+      {{ end }}{{ end }}
+      {{ if lt (add $index 1) (len $other) }}{{ with index $other (add $index 1) }}
+        <a href="{{ .RelPermalink }}" class="case-next"><span class="eyebrow">{{ T "next" }} →</span><span>{{ .Title }}</span></a>
+      {{ end }}{{ end }}
+    </nav>
+  {{ end }}
+</article>
+{{ end }}

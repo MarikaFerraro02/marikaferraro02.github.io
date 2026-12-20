@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /{{ with urls.Parse .Site.BaseURL }}{{ strings.TrimPrefix "/" .Path }}{{ end }}files/
+{{- if hasPrefix .Site.BaseURL "https://" }}
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{- end }}
